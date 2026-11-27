@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241713">
+<title>Bello Brew — Coffee, slowly.</title>
+<meta name="description" content="Bello Brew Coffee House — thoughtfully brewed coffee, fresh bakes and good company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#241713;--coffee:#39251e;--cream:#f6f0e7;--paper:#fffaf3;--muted:#8b786e;--wine:#762d3b;--line:#e7ddd1;--gold:#c49a62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}.announcement{background:var(--wine);color:#fff4eb;text-align:center;padding:9px 15px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:var(--paper);position:sticky;top:0;z-index:20;border-bottom:1px solid #eee5dc}.brand{font-family:'Playfair Display',serif;font-size:27px;letter-spacing:.08em;font-weight:700}.brand small{display:block;font:9px 'DM Sans';letter-spacing:.3em;text-align:center;margin-top:-3px}.navlinks{display:flex;gap:30px;align-items:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--wine)}.nav-actions{display:flex;gap:12px;align-items:center}.icon-btn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:50%;width:42px;height:42px;position:relative}.count{position:absolute;right:-4px;top:-5px;background:var(--wine);color:white;border-radius:50%;font-size:10px;min-width:18px;height:18px;display:grid;place-items:center}.menu-toggle{display:none}.hero{min-height:620px;height:min(76vh,760px);position:relative;overflow:hidden;background:#2c1c16;color:white}.slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;background-size:cover;background-position:center;display:flex;align-items:center}.slide.active{opacity:1}.slide:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,13,9,.78),rgba(24,13,9,.35) 55%,rgba(24,13,9,.05))}.hero-content{position:relative;z-index:1;padding:0 10vw;max-width:760px}.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#e4c69e}.hero h1{font:clamp(52px,7vw,92px)/1.02 'Playfair Display',serif;margin:22px 0}.hero p{font-size:15px;line-height:1.8;color:#f1e7dc;max-width:430px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:15px 22px;border:1px solid transparent;background:var(--wine);color:white;font-size:11px;letter-spacing:.15em;text-transform:uppercase;transition:.25s}.btn:hover{background:#57202b;transform:translateY(-2px)}.btn.light{background:transparent;border-color:#e8d9c9}.btn.light:hover{background:#fff;color:var(--ink)}.slider-controls{position:absolute;bottom:34px;right:7vw;display:flex;gap:9px;z-index:2}.slider-controls button{width:38px;height:38px;border-radius:50%;border:1px solid #ffffff88;color:white;background:#24171355}.dots{position:absolute;bottom:46px;left:10vw;display:flex;gap:8px;z-index:2}.dots button{width:24px;height:3px;border:0;background:#ffffff66;padding:0}.dots button.active{background:white}.ticker{background:var(--paper);padding:18px 5vw;display:flex;justify-content:center;gap:34px;flex-wrap:wrap;color:var(--wine);font-size:10px;letter-spacing:.2em;text-transform:uppercase}.section{padding:100px 8vw}.section-head{text-align:center;max-width:680px;margin:0 auto 48px}.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--wine)}h2{font:clamp(36px,4.3vw,56px)/1.12 'Playfair Display',serif;margin:14px 0 18px}.section-head p,.story-copy p{color:var(--muted);line-height:1.9;font-size:14px}.story{display:grid;grid-template-columns:1.05fr .95fr;gap:8vw;align-items:center;background:#eee5d9}.photo{min-height:510px;background-size:cover;background-position:center;position:relative}.photo:after{content:"";position:absolute;inset:18px;border:1px solid #ffffff77;pointer-events:none}.story-copy{max-width:490px}.story-copy .btn{margin-top:18px}.menu-section{background:var(--paper)}.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-12px 0 36px}.tab{border:1px solid var(--line);background:transparent;padding:10px 17px;color:var(--muted);font-size:10px;letter-spacing:.13em;text-transform:uppercase}.tab.active,.tab:hover{background:var(--ink);color:white;border-color:var(--ink)}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.menu-card{background:var(--cream);transition:transform .25s;overflow:hidden}.menu-card:hover{transform:translateY(-5px)}.menu-img{height:235px;background-size:cover;background-position:center}.menu-info{padding:21px}.menu-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.menu-info h3{font:22px 'Playfair Display',serif;margin:0}.price{font-size:13px;color:var(--wine);font-weight:700;white-space:nowrap}.menu-info p{font-size:12px;color:var(--muted);line-height:1.7;min-height:40px}.add{border:0;border-bottom:1px solid var(--wine);padding:7px 0;background:none;color:var(--wine);font-size:10px;letter-spacing:.15em;text-transform:uppercase}.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:230px 230px;gap:12px}.gallery div{background-size:cover;background-position:center;min-height:180px}.gallery div:first-child{grid-row:span 2}.locations{background:#2b1c17;color:#fff7ee}.locations .section-head p{color:#c9b9ac}.location-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.location-card{min-height:360px;background-size:cover;background-position:center;position:relative;display:flex;align-items:end;padding:30px}.location-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1c100ddc,transparent 75%)}.location-card>div{position:relative}.location-card h3{font:30px 'Playfair Display';margin:0 0 7px}.location-card p{font-size:12px;color:#eaded2;line-height:1.7}.location-card .btn{margin-top:10px}.membership{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7vw;background:#e9ded0}.membership-art{min-height:390px;background-size:cover;background-position:center}.membership-copy p{color:var(--muted);line-height:1.9;font-size:14px}.membership-copy ul{padding-left:18px;color:var(--muted);font-size:13px;line-height:2.1;margin:22px 0}.footer{background:#1e1411;color:#e9ddd2;padding:65px 8vw 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:48px}.footer .brand{color:#fff}.footer p,.footer a{font-size:12px;color:#b9a99d;line-height:2}.footer h4{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#d8b98e}.copyright{border-top:1px solid #ffffff22;padding-top:20px;font-size:10px;color:#98877b;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.drawer-backdrop,.modal-backdrop{position:fixed;inset:0;background:#120b09a8;z-index:40;opacity:0;pointer-events:none;transition:.25s}.drawer-backdrop.open,.modal-backdrop.open{opacity:1;pointer-events:auto}.drawer{position:fixed;z-index:41;right:0;top:0;height:100%;width:min(430px,100%);background:var(--paper);transform:translateX(100%);transition:.3s;padding:28px;display:flex;flex-direction:column}.drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h3{font:28px 'Playfair Display';margin:0}.close{border:0;background:none;font-size:25px;color:var(--ink)}.cart-items{overflow:auto;flex:1;padding:15px 0}.cart-row{display:grid;grid-template-columns:1fr auto;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}.cart-row strong{font:17px 'Playfair Display'}.cart-row small{display:block;color:var(--muted);margin-top:5px}.qty{display:flex;align-items:center;gap:10px}.qty button{width:25px;height:25px;border:1px solid var(--line);background:none}.cart-foot{border-top:1px solid var(--line);padding-top:18px}.subtotal{display:flex;justify-content:space-between;margin-bottom:16px}.empty{color:var(--muted);font-size:13px;text-align:center;padding:45px 0}.modal{position:fixed;z-index:42;left:50%;top:50%;transform:translate(-50%,-45%);width:min(480px,calc(100% - 30px));background:var(--paper);padding:32px;opacity:0;pointer-events:none;transition:.25s}.modal.open{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}.modal h3{font:30px 'Playfair Display';margin:0 0 8px}.modal p{font-size:12px;line-height:1.7;color:var(--muted)}.field{margin:15px 0}.field label{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:7px}.field input,.field select{width:100%;padding:13px;border:1px solid var(--line);background:white;font:13px 'DM Sans'}.notice{font-size:10px!important;color:var(--wine)!important;background:#f3e7e4;padding:10px}.chat-launch{position:fixed;bottom:22px;right:22px;z-index:25;border:0;background:var(--wine);color:white;padding:15px 19px;border-radius:30px;box-shadow:0 8px 25px #24171333;font-size:11px;letter-spacing:.1em}.chatbox{position:fixed;right:22px;bottom:82px;width:min(340px,calc(100% - 44px));height:410px;background:var(--paper);z-index:30;box-shadow:0 12px 40px #1c100d44;display:none;flex-direction:column}.chatbox.open{display:flex}.chathead{background:var(--ink);color:white;padding:16px;display:flex;justify-content:space-between}.chathead strong{font:19px 'Playfair Display'}.chatbody{padding:16px;flex:1;overflow:auto;font-size:12px;line-height:1.6}.bubble{background:#eee5d9;padding:10px 12px;margin:8px 0;max-width:90%;}.bubble.user{background:#ead9dc;margin-left:auto}.chat-input{display:flex;border-top:1px solid var(--line)}.chat-input input{border:0;flex:1;padding:13px;background:white;min-width:0}.chat-input button{border:0;background:var(--wine);color:white;padding:0 16px}.mobile-nav{display:none}
+@media(max-width:850px){.nav{padding:0 5vw}.navlinks{gap:15px;font-size:10px}.section{padding:75px 6vw}.menu-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.story{gap:5vw}.gallery{grid-template-rows:180px 180px}}
+@media(max-width:640px){.nav{height:70px}.navlinks{display:none}.menu-toggle{display:block}.hero{height:680px;min-height:600px}.hero-content{padding:0 7vw}.hero h1{font-size:56px}.dots{left:7vw}.slider-controls{right:7vw}.story,.membership,.location-grid{grid-template-columns:1fr}.photo{min-height:350px;order:2}.story-copy{order:1}.menu-grid{grid-template-columns:1fr}.menu-img{height:250px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery div:first-child{grid-row:auto;grid-column:span 2}.location-card{min-height:300px}.membership-art{min-height:300px;order:2}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:span 2}.ticker{gap:15px;font-size:9px}.section-head{margin-bottom:35px}}
+</style>
+</head>
+<body>
+<div class="announcement">A little pause, a better cup · Freshly brewed every day</div>
+<header class="nav">
+<a class="brand" href="#home">BELLO BREW<small>COFFEE HOUSE</small></a>
+<nav class="navlinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#locations">Our locations</a><a href="#membership">Membership</a><a href="#story">Our story</a></nav>
+<div class="nav-actions"><button class="icon-btn" aria-label="Open shopping bag" onclick="openCart()">♧<span class="count" id="cartCount">0</span></button><button class="icon-btn menu-toggle" aria-label="Open menu" onclick="document.getElementById('mobileNav').classList.toggle('open')">☰</button></div>
+</header>
+<nav id="mobileNav" class="mobile-nav"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#locations">Our locations</a><a href="#membership">Membership</a><a href="#story">Our story</a></nav>
+<main>
+<section class="hero" id="home">
+<div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=88')"><div class="hero-content"><div class="eyebrow">Coffee, slowly. Life, fully.</div><h1>Find your<br>little ritual.</h1><p>Thoughtfully sourced beans, beautifully made cups and something warm from the oven. Your favourite corner of the day is waiting.</p><div class="actions"><a class="btn" href="#menu">Explore the menu</a><a class="btn light" href="#locations">Find a café</a></div></div></div>
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=2000&q=88')"><div class="hero-content"><div class="eyebrow">Made with a little more care</div><h1>Good things<br>take time.</h1><p>From the first crack of the espresso to the last crumb of a fresh bake, we believe the details make the moment.</p><div class="actions"><a class="btn" href="#story">Meet Bello Brew</a><a class="btn light" href="#menu">See what's brewing</a></div></div></div>
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=2000&q=88')"><div class="hero-content"><div class="eyebrow">Your table is ready</div><h1>Stay for<br>one more.</h1><p>Bring a book, bring a friend, or bring absolutely nothing. There's room for you here.</p><div class="actions"><a class="btn" href="#locations">Visit us</a><a class="btn light" href="#membership">Join the circle</a></div></div></div>
+<div class="dots"><button class="active" aria-label="Slide 1" onclick="goSlide(0)"></button><button aria-label="Slide 2" onclick="goSlide(1)"></button><button aria-label="Slide 3" onclick="goSlide(2)"></button></div>
+<div class="slider-controls"><button aria-label="Previous slide" onclick="changeSlide(-1)">←</button><button aria-label="Next slide" onclick="changeSlide(1)">→</button></div>
+</section>
+<div class="ticker"><span>☕ Specialty coffee</span><span>✳ Fresh from the oven</span><span>♡ Made for slow moments</span></div>
+<section class="section story" id="story"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85')"></div><div class="story-copy"><div class="kicker">A good cup. A good feeling.</div><h2>More than coffee.<br>A place to belong.</h2><p>Bello Brew began with a simple thought: the best moments often happen when we slow down. We bring together carefully chosen coffee, honest ingredients and spaces that make you want to stay a little longer.</p><p>Whether it's your first coffee of the morning or a late afternoon catch-up, we're happy you're here.</p><a class="btn" href="#locations">Come say hello</a></div></section>
+<section class="section menu-section" id="menu"><div class="section-head"><div class="kicker">A few of our favourites</div><h2>Made to make your day.</h2><p>From familiar comforts to little discoveries, there's always something worth coming back for.</p></div>
+<div class="tabs" id="tabs"><button class="tab active" data-cat="All">All</button><button class="tab" data-cat="Coffee">Coffee</button><button class="tab" data-cat="Tea">Tea</button><button class="tab" data-cat="Kitchen">Kitchen</button><button class="tab" data-cat="Bakery">Bakery</button></div>
+<div class="menu-grid" id="menuGrid"></div></section>
+<section class="section"><div class="section-head"><div class="kicker">The Bello Brew feeling</div><h2>Come for the coffee.<br>Stay for the atmosphere.</h2><p>Soft light, familiar faces and the kind of afternoon you wish could last a little longer.</p></div><div class="gallery"><div style="background-image:url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85')"></div><div style="background-image:url('https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=85')"></div><div style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=85')"></div><div style="background-image:url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85')"></div><div style="background-image:url('https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=85')"></div></div></section>
+<section class="section locations" id="locations"><div class="section-head"><div class="kicker">Find your corner</div><h2>There's a seat for you.</h2><p>Drop in for a quick takeaway or settle in for the afternoon. Our sample locations below are placeholders for this website demo.</p></div><div class="location-grid"><article class="location-card" style="background-image:url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1100&q=85')"><div><div class="kicker">The neighbourhood café</div><h3>Bello Brew — Main Street</h3><p>Sample location · Dehradun, Uttarakhand<br>Mon–Sun · 8:00 AM – 10:00 PM</p><button class="btn light" onclick="showLocation()">View café details</button></div></article><article class="location-card" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85')"><div><div class="kicker">A slower escape</div><h3>Bello Brew — The Hills</h3><p>Concept location · Mountain-view café<br>Opening hours shown for demo only</p><button class="btn light" onclick="showLocation()">View café details</button></div></article></div></section>
+<section class="section membership" id="membership"><div class="membership-copy"><div class="kicker">The Bello Brew circle</div><h2>A little love<br>in every visit.</h2><p>Good coffee is even better when it comes with a little something extra. Join our demo membership to preview the kind of perks we have in mind.</p><ul><li>Earn points with every visit</li><li>Birthday treats and member surprises</li><li>First taste of seasonal specials</li></ul><button class="btn" onclick="openMember()">Become a member</button></div><div class="membership-art" style="background-image:url('https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1100&q=85')"></div></section>
+</main>
+<footer class="footer"><div class="footer-grid"><div><a class="brand" href="#home">BELLO BREW<small>COFFEE HOUSE</small></a><p>Thoughtful coffee. Fresh bakes.<br>Room for one more.</p></div><div><h4>Explore</h4><a href="#menu">Our menu</a><br><a href="#story">Our story</a><br><a href="#membership">Membership</a></div><div><h4>Visit</h4><p>Sample address for demo<br>Dehradun, Uttarakhand, India<br>hello@bellobrew.example</p></div><div><h4>Hours</h4><p>Monday – Sunday<br>8:00 AM – 10:00 PM<br><span style="color:#8f7d70">Demo hours — edit before launch</span></p></div></div><div class="copyright"><span>© 2026 Bello Brew Coffee House · Concept website</span><span>Instagram · Facebook · Contact</span></div></footer>
+
+<div class="drawer-backdrop" id="backdrop" onclick="closeCart()"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h3>Your bag</h3><button class="close" onclick="closeCart()" aria-label="Close bag">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-foot"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><button class="btn" style="width:100%" onclick="checkout()">Continue to checkout</button><p style="font-size:10px;color:var(--muted);line-height:1.6">Demo checkout only. No payment will be collected.</p></div></aside>
+<div class="modal-backdrop" id="modalBackdrop" onclick="closeModal()"></div><div class="modal" id="modal"><button class="close" style="float:right" onclick="closeModal()">×</button><div id="modalContent"></div></div>
+<button class="chat-launch" onclick="toggleChat()">ASK BELLO ✦</button><div class="chatbox" id="chatbox"><div class="chathead"><strong>Ask Bello</strong><button class="close" style="color:white" onclick="toggleChat()">×</button></div><div class="chatbody" id="chatbody"><div class="bubble">Hey there! I'm Bello, the demo café assistant. Ask me about the menu, opening hours or membership. ☕</div></div><form class="chat-input" onsubmit="sendChat(event)"><input id="chatInput" placeholder="Ask me something..." autocomplete="off"><button>Send</button></form></div>
+<script>
+const products=[
+{id:1,name:"Velvet Flat White",cat:"Coffee",price:190,desc:"Double espresso softened with silky steamed milk.",img:"photo-1534778101976-62847782c213"},
+{id:2,name:"Bello House Cappuccino",cat:"Coffee",price:180,desc:"A balanced classic with a cloud-soft foam finish.",img:"photo-1570968915860-54d5c301fa9f"},
+{id:3,name:"Slow Drip Cold Brew",cat:"Coffee",price:210,desc:"Steeped low and slow for a smooth, mellow finish.",img:"photo-1517701604599-bb29b565090c"},
+{id:4,name:"Rose Cardamom Chai",cat:"Tea",price:160,desc:"Fragrant black tea with warming spice and a floral note.",img:"photo-1571934811356-5cc061b6821f"},
+{id:5,name:"Citrus Iced Tea",cat:"Tea",price:150,desc:"Bright, refreshing tea with a gentle citrus lift.",img:"photo-1556679343-c7306c1976bc"},
+{id:6,name:"Mushroom Melt Toastie",cat:"Kitchen",price:280,desc:"Sautéed mushrooms, herbs and melted cheese on sourdough.",img:"photo-1528735602780-2552fd46c7af"},
+{id:7,name:"Pesto Garden Sandwich",cat:"Kitchen",price:260,desc:"Basil pesto, crisp greens and roasted vegetables.",img:"photo-1525351484163-7529414344d8"},
+{id:8,name:"Butter Croissant",cat:"Bakery",price:140,desc:"Golden, flaky layers baked fresh each morning.",img:"photo-1555507036-ab1f4038808a"},
+{id:9,name:"Dark Chocolate Brownie",cat:"Bakery",price:170,desc:"A rich, fudgy square with a delicate crackly top.",img:"photo-1606313564200-e75d5e30476c"}
+];
+let cart=JSON.parse(localStorage.getItem('belloCart')||'{}');
+function renderMenu(cat='All'){document.getElementById('menuGrid').innerHTML=products.filter(p=>cat==='All'||p.cat===cat).map(p=>`<article class="menu-card"><div class="menu-img" style="background-image:url('https://images.unsplash.com/${p.img}?auto=format&fit=crop&w=800&q=82')"></div><div class="menu-info"><div class="menu-top"><h3>${p.name}</h3><span class="price">₹${p.price}</span></div><p>${p.desc}</p><button class="add" onclick="addToCart(${p.id})">Add to bag +</button></div></article>`).join('')}
+document.getElementById('tabs').addEventListener('click',e=>{if(!e.target.matches('.tab'))return;document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));e.target.classList.add('active');renderMenu(e.target.dataset.cat)});
+function saveCart(){localStorage.setItem('belloCart',JSON.stringify(cart));renderCart()}
+function addToCart(id){cart[id]=(cart[id]||0)+1;saveCart();openCart()}
+function renderCart(){let entries=Object.entries(cart).filter(([id,q])=>q>0);let count=entries.reduce((s,[id,q])=>s+q,0);document.getElementById('cartCount').textContent=count;document.getElementById('cartItems').innerHTML=entries.length?entries.map(([id,q])=>{let p=products.find(x=>x.id==id);return `<div class="cart-row"><div><strong>${p.name}</strong><small>₹${p.price} each</small></div><div class="qty"><button onclick="updateQty(${id},-1)">−</button><span>${q}</span><button onclick="updateQty(${id},1)">+</button></div></div>`}).join(''):'<div class="empty">Your bag is taking a little coffee break.<br>Add something lovely from the menu.</div>';let total=entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);document.getElementById('subtotal').textContent='₹'+total}
+function updateQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];saveCart()}
+function openCart(){document.getElementById('drawer').classList.add('open');document.getElementById('backdrop').classList.add('open')}
+function closeCart(){document.getElementById('drawer').classList.remove('open');document.getElementById('backdrop').classList.remove('open')}
+function openModal(content){document.getElementById('modalContent').innerHTML=content;document.getElementById('modal').classList.add('open');document.getElementById('modalBackdrop').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open');document.getElementById('modalBackdrop').classList.remove('open')}
+function checkout(){if(!Object.keys(cart).length){openModal('<h3>Your bag is empty</h3><p>Add a favourite from the menu before checking out.</p>');return}openModal(`<h3>One last thing.</h3><p class="notice">This is a front-end demo. No order is sent and no payment is collected.</p><form onsubmit="placeDemoOrder(event)"><div class="field"><label>Your name</label><input required placeholder="Name"></div><div class="field"><label>Phone number</label><input required type="tel" placeholder="Phone"></div><div class="field"><label>How would you like it?</label><select><option>Pickup</option><option>Dine in</option></select></div><button class="btn" style="width:100%">Place demo order</button></form>`)}
+function placeDemoOrder(e){e.preventDefault();cart={};saveCart();closeCart();openModal('<h3>Lovely choice!</h3><p>Your demo order has been recorded on this page only. In a real store, this step would connect to an ordering system.</p><button class="btn" onclick="closeModal()">Done</button>')}
+function openMember(){openModal(`<h3>Join the circle.</h3><p>Sign up for a preview of Bello Brew membership. This form is a local demo and does not store or send your details.</p><form onsubmit="event.preventDefault();openModal('<h3>You’re on the list!</h3><p>Thanks for trying the demo membership.</p><button class=btn onclick=closeModal()>Lovely</button>')"><div class="field"><label>Your name</label><input required placeholder="Your name"></div><div class="field"><label>Email address</label><input type="email" required placeholder="you@example.com"></div><button class="btn" style="width:100%">Join Bello Brew</button></form>`)}
+function showLocation(){openModal('<h3>See you soon.</h3><p>This is a sample café listing for the Bello Brew concept website. Replace it with your verified address, map link and contact details before publishing.</p><button class="btn" onclick="closeModal()">Got it</button>')}
+function toggleChat(){document.getElementById('chatbox').classList.toggle('open')}
+
+async function sendChat(e) {
+    e.preventDefault();
+
+    let input = document.getElementById('chatInput');
+    let message = input.value.trim();
+
+    if (!message) return;
+
+    let body = document.getElementById('chatbody');
+
+    // Display customer's message
+    body.innerHTML += `
+        <div class="bubble user">${escapeHtml(message)}</div>
+    `;
+
+    input.value = '';
+    body.scrollTop = body.scrollHeight;
+
+    // Show temporary loading message
+    body.innerHTML += `
+        <div class="bubble" id="botLoading">Bello is thinking...</div>
+    `;
+
+    body.scrollTop = body.scrollHeight;
+
+    try {
+        // Send message to Node.js backend
+        const response = await fetch('http://localhost:3000/api/chat', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ message: message })
+        });
+
+        const data = await response.json();
+
+        document.getElementById('botLoading')?.remove();
+
+        // Display chatbot response
+        const reply = data.reply || "Sorry, I couldn't find an answer.";
+
+        body.innerHTML += `
+            <div class="bubble">${escapeHtml(reply)}</div>
+        `;
+
+    } catch (error) {
+        document.getElementById('botLoading')?.remove();
+
+        body.innerHTML += `
+            <div class="bubble">
+                Sorry! Bello is temporarily unavailable. Please try again.
+            </div>
+        `;
+
+        console.error('Chatbot error:', error);
+    }
+
+    body.scrollTop = body.scrollHeight;
+}
+
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+let slide=0,slideTimer;function goSlide(n){let slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dots button')];slide=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===slide));dots.forEach((d,i)=>d.classList.toggle('active',i===slide));clearInterval(slideTimer);slideTimer=setInterval(()=>goSlide(slide+1),5500)}function changeSlide(d){goSlide(slide+d)}
+document.getElementById('mobileNav').addEventListener('click',e=>{if(e.target.tagName==='A')e.currentTarget.classList.remove('open')});
+renderMenu();renderCart();slideTimer=setInterval(()=>goSlide(slide+1),5500);
+</script>
+<style>.mobile-nav{background:var(--paper);padding:0 6vw;max-height:0;overflow:hidden;transition:max-height .25s}.mobile-nav.open{display:flex;flex-direction:column;max-height:260px;padding-top:10px;padding-bottom:15px}.mobile-nav a{padding:10px 0;text-transform:uppercase;font-size:11px;letter-spacing:.12em;border-bottom:1px solid var(--line)}</style>
+</body>
+</html>
