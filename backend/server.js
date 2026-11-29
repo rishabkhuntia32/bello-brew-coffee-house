@@ -1,8 +1,9 @@
-
+require("dotenv").config();
 const express = require("express");
 const { findAnswer } = require("./chatbot");
+const { askGemini } = require("./gemini");
 const cors = require("cors");
-require("dotenv").config();
+
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -24,24 +25,28 @@ app.get("/api/test", (req, res) => {
 });
 
 // Chatbot API
-app.post("/api/chat", (req, res) => {
-    const { message } = req.body;
+app.post("/api/chat", async (req, res) => {
+    const { message, history = [] } = req.body;
 
-    // Validate customer message
     if (!message || typeof message !== "string" || !message.trim()) {
-        return res.status(400).json({
-            success: false,
-            reply: "Please enter a valid message."
-        });
+        return res.status(400).json({ success: false, reply: "Please enter a valid message." });
     }
 
-    // Get chatbot response
-    const reply = findAnswer(message);
+    try {
+        if (process.env.GEMINI_API_KEY) {
+            const reply = await askGemini(message.trim(), history);
+            return res.json({ success: true, reply, suggestions: [], intent: "ai" });
+        }
 
-    res.json({
-        success: true,
-        reply: reply
-    });
+        // Keeps local development usable before an API key is configured.
+        const result = findAnswer(message, Array.isArray(history) ? history : []);
+        return res.json({ success: true, reply: result.reply, suggestions: result.suggestions || [], intent: result.intent || "general", mode: "fallback" });
+    } catch (error) {
+        console.error("Ask Bello AI error:", error.message);
+        // Fall back to the existing FAQ assistant if Gemini is temporarily unavailable.
+        const result = findAnswer(message, Array.isArray(history) ? history : []);
+        return res.json({ success: true, reply: result.reply, suggestions: result.suggestions || [], intent: result.intent || "general", mode: "fallback" });
+    }
 });
 
 

@@ -23,18 +23,15 @@ const cafeInfo = {
     ],
 
     menu: [
-        { name: "Cappuccino", category: "Coffee", price: 160, vegan: false, description: "Espresso with steamed milk and foam" },
-        { name: "Americano", category: "Coffee", price: 130, vegan: true, description: "Espresso with hot water" },
-        { name: "Cold Coffee", category: "Coffee", price: 190, vegan: false, description: "Chilled creamy coffee" },
-        { name: "Cafe Latte", category: "Coffee", price: 170, vegan: false, description: "Espresso with steamed milk" },
-        { name: "Mocha", category: "Coffee", price: 200, vegan: false, description: "Coffee blended with chocolate and milk" },
-        { name: "Hot Chocolate", category: "Beverages", price: 180, vegan: false, description: "Rich chocolate drink" },
-        { name: "Green Tea", category: "Tea", price: 110, vegan: true, description: "Light refreshing green tea" },
-        { name: "Blueberry Muffin", category: "Bakery", price: 120, vegan: false, description: "Soft blueberry muffin" },
-        { name: "Chocolate Brownie", category: "Bakery", price: 140, vegan: false, description: "Rich chocolate brownie" },
-        { name: "Butter Croissant", category: "Bakery", price: 130, vegan: false, description: "Flaky buttery pastry" },
-        { name: "Veg Sandwich", category: "Kitchen", price: 180, vegan: false, description: "Grilled vegetable sandwich" },
-        { name: "French Fries", category: "Kitchen", price: 120, vegan: true, description: "Crispy salted fries" }
+        { name: "Velvet Flat White", category: "Coffee", price: 190, vegan: null, description: "Double espresso softened with silky steamed milk." },
+        { name: "Bello House Cappuccino", category: "Coffee", price: 180, vegan: null, description: "A balanced classic with a cloud-soft foam finish." },
+        { name: "Slow Drip Cold Brew", category: "Coffee", price: 210, vegan: null, description: "Steeped low and slow for a smooth, mellow finish." },
+        { name: "Rose Cardamom Chai", category: "Tea", price: 160, vegan: null, description: "Fragrant black tea with warming spice and a floral note." },
+        { name: "Citrus Iced Tea", category: "Tea", price: 150, vegan: null, description: "Bright, refreshing tea with a gentle citrus lift." },
+        { name: "Mushroom Melt Toastie", category: "Kitchen", price: 280, vegan: null, description: "Saut\u00e9ed mushrooms, herbs and melted cheese on sourdough." },
+        { name: "Pesto Garden Sandwich", category: "Kitchen", price: 260, vegan: null, description: "Basil pesto, crisp greens and roasted vegetables." },
+        { name: "Butter Croissant", category: "Bakery", price: 140, vegan: null, description: "Golden, flaky layers baked fresh each morning." },
+        { name: "Dark Chocolate Brownie", category: "Bakery", price: 170, vegan: null, description: "A rich, fudgy square with a delicate crackly top." }
     ],
 
     faq: [
@@ -60,31 +57,31 @@ const cafeInfo = {
         },
         {
             question: "What coffee options do you have?",
-            answer: "We serve Cappuccino, Americano, Cold Coffee, Cafe Latte and Mocha."
+            answer: "Our coffee selection includes Velvet Flat White (₹190), Bello House Cappuccino (₹180) and Slow Drip Cold Brew (₹210)."
         },
         {
             question: "What is the cheapest coffee?",
-            answer: "Americano is our cheapest coffee option at ₹130."
+            answer: "Bello House Cappuccino is our lowest-priced coffee at ₹180."
         },
         {
             question: "How much does a cappuccino cost?",
-            answer: "A Cappuccino costs ₹160."
+            answer: "A Bello House Cappuccino costs ₹180."
         },
         {
             question: "Do you serve cold coffee?",
-            answer: "Yes! Our Cold Coffee costs ₹190."
+            answer: "Yes! Our Slow Drip Cold Brew costs ₹210."
         },
         {
             question: "Do you serve tea?",
-            answer: "Yes, we offer Green Tea for ₹110."
+            answer: "Yes, we offer Rose Cardamom Chai for ₹160 and Citrus Iced Tea for ₹150."
         },
         {
             question: "Do you have bakery items?",
-            answer: "Yes! We offer Blueberry Muffins, Chocolate Brownies and Butter Croissants."
+            answer: "Yes! We offer Butter Croissants and Dark Chocolate Brownies."
         },
         {
             question: "Do you serve sandwiches?",
-            answer: "Yes, our Veg Sandwich costs ₹180."
+            answer: "Yes! We offer a Mushroom Melt Toastie for ₹280 and a Pesto Garden Sandwich for ₹260."
         },
         {
             question: "Do you have vegan options?",
@@ -148,11 +145,11 @@ const cafeInfo = {
         },
         {
             question: "Do you have vegetarian food?",
-            answer: "Yes, our menu includes Veg Sandwich, French Fries and vegetarian bakery options. Please confirm ingredients with staff."
+            answer: "Our menu includes a Mushroom Melt Toastie, Pesto Garden Sandwich, Butter Croissant and Dark Chocolate Brownie. Please confirm ingredients with staff."
         },
         {
             question: "What desserts do you serve?",
-            answer: "We offer Chocolate Brownies for ₹140 and Blueberry Muffins for ₹120."
+            answer: "We offer Dark Chocolate Brownies for ₹170."
         },
         {
             question: "How can I contact Bello Brew?",
